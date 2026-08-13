@@ -1,0 +1,136 @@
+/* ---------- About Page ---------- */
+
+.container{
+    width:85%;
+    margin:0;
+      padding:20px;
+}
+
+/* Heading */
+
+.container h1{
+    font-size:50px;
+    margin-top:40px;
+    margin-bottom:30px;
+    color:#2f2218;
+      padding:20px;
+    
+}
+p{
+    padding:10px;
+}
+
+/* About Section */
+
+.about-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:50px;
+      padding:30px;
+}
+
+.about-image{
+    width:38%;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:8px;
+    border:5px solid white;
+    box-shadow:0px 2px 10px gray;
+}
+
+.about-text{
+    width:58%;
+    
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:32px;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+/* Divider */
+
+hr{
+    margin:45px 0;
+    border:1px solid #d4b16a;
+}
+
+/* Section Headings */
+
+h2{
+    font-size:38px;
+    color:#2f2218;
+    margin-bottom:20px;
+      padding:20px;
+}
+
+/* Why Choose Us */
+
+ul{
+    margin-left:30px;
+}
+
+ul li{
+    font-size:18px;
+    line-height:35px;
+}
+
+/* Definition List */
+
+dl{
+    margin-top:20px;
+}
+
+dt{
+    font-size:24px;
+    font-weight:bold;
+    color:#6b4c32;
+    margin-top:20px;
+}
+
+dd{
+    font-size:18px;
+    margin-left:20px;
+    margin-top:8px;
+    line-height:28px;
+}
+
+/* Mission */
+
+.container p{
+    font-size:18px;
+    line-height:30px;
+}
+
+footer{
+
+    background:#2B211B;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    padding:40px;
+
+    margin-top:50px;
+
+}
+
+.footer-box{
+
+    width:30%;
+
+}
+
+.footer-box h3{
+
+    color:#C89B4B;
+
+}
